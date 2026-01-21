@@ -1,0 +1,267 @@
+
+.dashboard-main {
+  width: 100%;
+  height: 100%;
+}
+
+.header-card-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.header-card {
+  height: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 25px;
+  padding: 0 18px;
+}
+
+.header-card label {
+  font-size: 18px;
+}
+
+.search-box {
+  height: 50px;
+}
+
+.select-line {
+  height: 3px;
+  width: 0%;
+  margin-top: 5px;
+  transition: width 0.3s ease-in-out;
+}
+
+/* User Card */
+
+.user-card {
+  height: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 25px;
+  padding: 0 18px;
+}
+
+.user-card label {
+  font-size: 18px;
+}
+
+/* DashBoard */
+
+.dashboard-content {
+  display: flex;
+  margin: 3px 0px 10px 0;
+}
+
+.right-side {
+  position: relative;
+  width: 20%;
+  height: 87vh;
+  border-radius: 0 1.7em 1.7em 0;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  align-items: center;
+  padding: 10px 0;
+}
+
+hr.hr-1 {
+  position: absolute;
+  left: 0;
+  border: 0;
+  height: 84vh;
+  width: 3px;
+}
+
+.hr-before {
+  content: '""';
+  display: inline-block;
+  vertical-align: middle;
+  position: absolute;
+  left: 1px;
+  top: 4%;
+  height: 50%;
+  width: 1px;
+}
+
+.hr-after {
+  content: '""';
+  display: inline-block;
+  vertical-align: middle;
+  position: absolute;
+  left: 1px;
+  bottom: 3%;
+  height: 50%;
+  width: 1px;
+}
+
+.chart::-webkit-scrollbar {
+  display: none;
+}
+
+.statistic-card-main {
+  width: 100%;
+  padding: 0.5em 1em;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 0.5em;
+}
+
+.space-between {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.last-month label {
+  font-size: 0.9em;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.current-month {
+  font-size: 1rem;
+  font-weight: bold;
+  white-space: nowrap;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.sales-card-label, .sales-card-number {
+  margin: 0;
+  padding: 0;
+}
+.sales-card-number {
+  text-align: right;
+}
+.left-side-title {
+  margin: 0 0 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.switch-graph label {
+  font-weight: bold;
+  font-size: 1em;
+  margin: 0.5em; 
+}
+
+.master-btn {
+  cursor: pointer;
+  padding: 0.2em 0.5em;
+  margin: 0 5px;
+  border-radius: 0.3em;
+  font-size: 0.9em;
+}
+
+.dashboard-date-picker .ant-picker-input input {
+  display: none;
+}
+
+.dashboard-date-picker .ant-picker-clear {
+  display: none;
+}
+
+.dashboard-date-picker .ant-picker-suffix {
+  color: black;
+}
+
+.right-side-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+  .dashboard-content {
+    display: flex;
+    flex-direction: column-reverse;
+    height: 77%;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .wrapper {
+    height: 50%;
+    width: 100%;
+  }
+  .left-side {
+    width: 100%;
+  }
+
+  .left-side-title {
+    margin: 0px;
+  }
+
+  .saleas-data .statistic-card-main {
+    position: relative;
+    right: 85px;
+    font-size: 12px;
+  }
+
+  .salesdata1 .statistic-card-main {
+    position: relative;
+    left: 95px;
+    bottom: 155px;
+    font-size: 12px;
+  }
+
+  .left-side-title {
+    display: block;
+  }
+
+  .salesdata2 .statistic-card-main {
+    position: relative;
+    left: 95px;
+    bottom: 140px;
+    font-size: 12px;
+  }
+
+  .salesdata3 {
+    position: relative;
+    bottom: 130px;
+  }
+
+  .saleasdata .statistic-card-main {
+    position: relative;
+    right: 85px;
+    font-size: 12px;
+  }
+
+
+  .salesdata0 .statistic-card-main {
+    position: relative;
+    right: 85px;
+    font-size: 12px;
+  }
+
+  .right-side
+    .salesdata1
+    > .statistic-card-main
+    .salesdata2
+    > .statistic-card-main {
+    position: relative;
+    left: 0%;
+  }
+
+  .statistic-card-main {
+    height: 100%;
+    margin: 3px;
+  }
+
+  .right-side {
+    width: 100%;
+    height: 70%;
+    padding: 0px;
+  }
+}

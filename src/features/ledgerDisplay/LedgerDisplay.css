@@ -1,0 +1,4 @@
+.ant-table .ant-table-thead > tr > th,
+.ant-table .ant-table-thead > tr > td{
+    padding: 8px;
+}
